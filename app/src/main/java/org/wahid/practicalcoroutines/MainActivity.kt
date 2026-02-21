@@ -26,7 +26,7 @@ class MainActivity : ComponentActivity() {
             PracticalCoroutinesTheme {
                 Scaffold(modifier = Modifier.fillMaxSize()){
                         val innerPadding  = it
-                    
+
                 }
             }
         }
